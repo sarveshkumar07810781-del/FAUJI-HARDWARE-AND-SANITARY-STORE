@@ -1,0 +1,6 @@
+{
+  "name": "Fauji Hardware & Sanitary Store",
+  "description": "Complete plumbing supplies, sanitaryware, water tanks, and fast home plumber repair services near Abdulla Masjid, Mubarikpur, Punhana, Nuh, Haryana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
